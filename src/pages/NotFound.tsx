@@ -1,0 +1,10 @@
+import { Link } from 'react-router-dom'
+
+export default function NotFound() {
+  return (
+    <section>
+      <h2>404</h2>
+      <p>Nothing lives here. <Link to="/">Back home</Link>.</p>
+    </section>
+  )
+}
